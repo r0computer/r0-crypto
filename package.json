@@ -1,0 +1,48 @@
+{
+  "name": "@r0computer/crypto",
+  "version": "0.3.0",
+  "description": "Small cryptography helpers for browsers and Node.js (ASN.1 parsing, PEM, canonical JSON, Merkle proofs, signature checks over Web Crypto). Used by r0 to verify attestation evidence.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "sideEffects": false,
+  "engines": {
+    "node": ">=20.19"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./noble": {
+      "types": "./dist/noble.d.ts",
+      "import": "./dist/noble.js",
+      "default": "./dist/noble.js"
+    }
+  },
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@noble/curves": "^2.4.0"
+  },
+  "files": [
+    "dist"
+  ],
+  "keywords": [
+    "cryptography",
+    "asn1",
+    "encoding",
+    "browser",
+    "webcrypto",
+    "sigstore"
+  ],
+  "author": "r0 <dev@r0.computer>",
+  "homepage": "https://r0.computer",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/r0computer/r0-crypto.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
